@@ -4,6 +4,29 @@
 
 A comprehensive, enterprise-grade agentic framework for loan origination systems that complies with Freddie Mac, Kindle Lending, and industry standards. Built on AWS Bedrock with advanced LLM capabilities, multi-agent architecture, and robust compliance monitoring.
 
+### 🚀 Quickstart (run as-is, minimal setup)
+```bash
+# 1) Clone and enter the repo
+git clone https://github.com/saiindkan/enterprise-agentic-loan-system.git
+cd enterprise-agentic-loan-system
+
+# 2) Create venv and install deps (no dev tooling required)
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+
+# 3) (Optional) Copy env and add AWS creds if you have Bedrock access
+cp .env.example .env
+# export AWS credentials in your shell OR fill .env (region defaults to us-east-1)
+
+# 4) Run the sample workflow (auto-loads 3 PDFs from sample_documents/)
+python main.py
+```
+
+Notes:
+- The script automatically loads `Loan_Application_1.pdf`, `Bank_Statement_1.pdf`, and `Pay_Stub_1.pdf` from `sample_documents/` and runs the full pipeline end-to-end.
+- If Bedrock access isn’t configured, the run will still complete with fallbacks/placeholders where applicable so you can demo the orchestration and outputs.
+
 ## 🏗️ **Architecture**
 
 ### **Loan Origination System Standards Compliance**
