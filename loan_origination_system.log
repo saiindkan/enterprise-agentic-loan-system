@@ -1,0 +1,465 @@
+2025-09-27 11:22:26,489 - botocore.credentials - INFO - Found credentials in shared credentials file: ~/.aws/credentials
+2025-09-27 11:22:26,657 - agents.base_agent - INFO - Initialized agent: doc_processing_agent (Document Processing Agent)
+2025-09-27 11:22:26,657 - main - INFO - Initialized 1 agents
+2025-09-27 11:22:26,657 - main - INFO - Loan Origination System initialized
+2025-09-27 11:22:52,720 - botocore.credentials - INFO - Found credentials in shared credentials file: ~/.aws/credentials
+2025-09-27 11:22:52,792 - agents.base_agent - INFO - Initialized agent: doc_processing_agent (Document Processing Agent)
+2025-09-27 11:22:52,792 - main - INFO - Initialized 1 agents
+2025-09-27 11:22:52,792 - main - INFO - Loan Origination System initialized
+2025-09-27 11:23:27,261 - botocore.credentials - INFO - Found credentials in shared credentials file: ~/.aws/credentials
+2025-09-27 11:23:27,427 - agents.base_agent - INFO - Initialized agent: doc_processing_agent (Document Processing Agent)
+2025-09-27 11:23:27,427 - __main__ - INFO - Initialized 1 agents
+2025-09-27 11:23:27,427 - __main__ - INFO - Loan Origination System initialized
+2025-09-27 11:23:27,427 - __main__ - INFO - Starting loan application processing...
+2025-09-27 11:23:27,427 - __main__ - INFO - Starting loan processing for loan ID: LOAN-001
+2025-09-27 11:23:27,427 - __main__ - INFO - Step 1: Document Processing for loan LOAN-001
+2025-09-27 11:23:27,427 - agents.document_processing_agent - INFO - Processing 2 documents for loan LOAN-001
+2025-09-27 11:23:27,427 - agents.document_processing_agent - INFO - Processing document: loan_application.pdf (pdf)
+2025-09-27 11:23:27,427 - agents.document_processing_agent - ERROR - PDF text extraction failed: EOF marker not found
+2025-09-27 11:23:27,427 - agents.document_processing_agent - ERROR - Text extraction failed: EOF marker not found
+2025-09-27 11:23:27,427 - agents.document_processing_agent - ERROR - Failed to process document loan_application.pdf: EOF marker not found
+2025-09-27 11:23:27,427 - agents.document_processing_agent - ERROR - Document processing failed: EOF marker not found
+2025-09-27 11:23:27,427 - agents.base_agent - ERROR - Agent doc_processing_agent failed: EOF marker not found
+2025-09-27 11:23:27,427 - __main__ - ERROR - Document processing failed: EOF marker not found
+2025-09-27 11:23:27,427 - __main__ - ERROR - Loan processing failed for loan LOAN-001: EOF marker not found
+2025-09-27 11:23:27,427 - __main__ - ERROR - System error: EOF marker not found
+2025-09-27 14:29:17,228 - botocore.credentials - INFO - Found credentials in shared credentials file: ~/.aws/credentials
+2025-09-27 14:29:17,423 - agents.base_agent - INFO - Initialized agent: doc_processing_agent (Document Processing Agent)
+2025-09-27 14:29:17,424 - main - INFO - Initialized 1 agents
+2025-09-27 14:29:17,424 - main - INFO - Loan Origination System initialized
+2025-09-27 14:31:13,776 - botocore.credentials - INFO - Found credentials in shared credentials file: ~/.aws/credentials
+2025-09-27 14:31:14,022 - agents.base_agent - INFO - Initialized agent: doc_processing_agent (Document Processing Agent)
+2025-09-27 14:31:14,022 - main - INFO - Initialized 1 agents
+2025-09-27 14:31:14,022 - main - INFO - Loan Origination System initialized
+2025-09-27 14:31:14,030 - agents.base_agent - INFO - Initialized agent: doc_processing_agent (Document Processing Agent)
+2025-09-27 14:34:07,956 - botocore.credentials - INFO - Found credentials in shared credentials file: ~/.aws/credentials
+2025-09-27 14:34:08,150 - agents.base_agent - INFO - Initialized agent: doc_processing_agent (Document Processing Agent)
+2025-09-27 14:34:08,150 - main - INFO - Initialized 1 agents
+2025-09-27 14:34:08,151 - main - INFO - Loan Origination System initialized
+2025-09-27 14:34:19,472 - botocore.credentials - INFO - Found credentials in shared credentials file: ~/.aws/credentials
+2025-09-27 14:34:19,543 - agents.base_agent - INFO - Initialized agent: doc_processing_agent (Document Processing Agent)
+2025-09-27 14:34:19,543 - __main__ - INFO - Initialized 1 agents
+2025-09-27 14:34:19,543 - __main__ - INFO - Loan Origination System initialized
+2025-09-27 14:34:19,543 - __main__ - INFO - Starting loan application processing...
+2025-09-27 14:34:19,543 - __main__ - INFO - Starting loan processing for loan ID: LOAN-001
+2025-09-27 14:34:19,543 - __main__ - INFO - Step 1: Document Processing for loan LOAN-001
+2025-09-27 14:34:19,543 - agents.document_processing_agent - INFO - Processing 2 documents for loan LOAN-001
+2025-09-27 14:34:19,543 - agents.document_processing_agent - INFO - Processing document: loan_application.pdf (pdf)
+2025-09-27 14:34:19,543 - agents.document_processing_agent - ERROR - PDF text extraction failed: EOF marker not found
+2025-09-27 14:34:19,543 - agents.document_processing_agent - ERROR - Text extraction failed: EOF marker not found
+2025-09-27 14:34:19,544 - agents.document_processing_agent - ERROR - Failed to process document loan_application.pdf: EOF marker not found
+2025-09-27 14:34:19,544 - agents.document_processing_agent - ERROR - Document processing failed: EOF marker not found
+2025-09-27 14:34:19,544 - agents.base_agent - ERROR - Agent doc_processing_agent failed: EOF marker not found
+2025-09-27 14:34:19,544 - __main__ - ERROR - Document processing failed: EOF marker not found
+2025-09-27 14:34:19,544 - __main__ - ERROR - Loan processing failed for loan LOAN-001: EOF marker not found
+2025-09-27 14:34:19,544 - __main__ - ERROR - System error: EOF marker not found
+2025-09-27 14:35:31,442 - botocore.credentials - INFO - Found credentials in shared credentials file: ~/.aws/credentials
+2025-09-27 14:35:31,646 - agents.base_agent - INFO - Initialized agent: doc_processing_agent (Document Processing Agent)
+2025-09-27 14:35:31,646 - __main__ - INFO - Initialized 1 agents
+2025-09-27 14:35:31,646 - __main__ - INFO - Loan Origination System initialized
+2025-09-27 14:35:31,648 - __main__ - INFO - Starting loan application processing...
+2025-09-27 14:35:31,648 - __main__ - INFO - Starting loan processing for loan ID: LOAN-001
+2025-09-27 14:35:31,648 - __main__ - INFO - Step 1: Document Processing for loan LOAN-001
+2025-09-27 14:35:31,648 - agents.document_processing_agent - INFO - Processing 3 documents for loan LOAN-001
+2025-09-27 14:35:31,648 - agents.document_processing_agent - INFO - Processing document: Loan_Application_1.pdf (pdf)
+2025-09-27 14:35:31,807 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-27 14:35:31,807 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-27 14:35:32,873 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-09-27 14:35:32,902 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-27 14:35:32,902 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-27 14:35:41,276 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-09-27 14:35:41,277 - agents.document_processing_agent - INFO - Successfully processed document Loan_Application_1.pdf: other (confidence: 0.00)
+2025-09-27 14:35:41,277 - agents.document_processing_agent - INFO - Processing document: Bank_Statement_1.pdf (pdf)
+2025-09-27 14:35:41,325 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-27 14:35:41,326 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-27 14:35:42,485 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-09-27 14:35:42,518 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-27 14:35:42,518 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-27 14:36:26,203 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-09-27 14:36:26,205 - agents.document_processing_agent - INFO - Successfully processed document Bank_Statement_1.pdf: other (confidence: 0.00)
+2025-09-27 14:36:26,205 - agents.document_processing_agent - INFO - Processing document: Pay_Stub_1.pdf (pdf)
+2025-09-27 14:36:26,243 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-27 14:36:26,244 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-27 14:36:27,378 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-09-27 14:36:27,407 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-27 14:36:27,407 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-27 14:36:32,248 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-09-27 14:36:32,249 - agents.document_processing_agent - INFO - Successfully processed document Pay_Stub_1.pdf: other (confidence: 0.00)
+2025-09-27 14:36:32,249 - agents.base_agent - INFO - Agent doc_processing_agent completed task successfully
+2025-09-27 14:36:32,249 - __main__ - INFO - Document processing completed for loan LOAN-001
+2025-09-27 14:36:32,249 - __main__ - INFO - Step 2: Compliance Check for loan LOAN-001
+2025-09-27 14:36:32,250 - __main__ - INFO - Compliance check completed: 25.0% compliant
+2025-09-27 14:36:32,250 - __main__ - INFO - Step 3: Risk Assessment for loan LOAN-001
+2025-09-27 14:36:32,250 - __main__ - INFO - Risk assessment completed: medium risk (score: 0.5)
+2025-09-27 14:36:32,250 - __main__ - INFO - Step 4: Underwriting Decision for loan LOAN-001
+2025-09-27 14:36:32,250 - __main__ - INFO - Underwriting decision completed: denied - Compliance violations
+2025-09-27 14:36:32,250 - __main__ - INFO - Successfully completed loan processing for loan LOAN-001
+2025-09-27 14:54:34,976 - botocore.credentials - INFO - Found credentials in shared credentials file: ~/.aws/credentials
+2025-09-27 14:54:35,124 - agents.base_agent - INFO - Initialized agent: doc_processing_agent (Document Processing Agent)
+2025-09-27 14:54:35,124 - __main__ - INFO - Initialized 1 agents
+2025-09-27 14:54:35,124 - __main__ - INFO - Loan Origination System initialized
+2025-09-27 14:54:35,125 - __main__ - INFO - Starting loan application processing...
+2025-09-27 14:54:35,125 - __main__ - INFO - Starting loan processing for loan ID: LOAN-001
+2025-09-27 14:54:35,125 - __main__ - INFO - Step 1: Document Processing for loan LOAN-001
+2025-09-27 14:54:35,125 - agents.document_processing_agent - INFO - Processing 3 documents for loan LOAN-001
+2025-09-27 14:54:35,125 - agents.document_processing_agent - INFO - Processing document: Loan_Application_1.pdf (pdf)
+2025-09-27 14:54:35,241 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-27 14:54:35,241 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-27 14:54:36,272 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-09-27 14:54:36,296 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-27 14:54:36,296 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-27 14:54:45,353 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-09-27 14:54:45,357 - agents.document_processing_agent - INFO - Successfully processed document Loan_Application_1.pdf: other (confidence: 0.00)
+2025-09-27 14:54:45,357 - agents.document_processing_agent - INFO - Processing document: Bank_Statement_1.pdf (pdf)
+2025-09-27 14:54:45,421 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-27 14:54:45,421 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-27 14:54:46,297 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-09-27 14:54:46,324 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-27 14:54:46,324 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-27 14:55:29,138 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-09-27 14:55:29,140 - agents.document_processing_agent - INFO - Successfully processed document Bank_Statement_1.pdf: other (confidence: 0.00)
+2025-09-27 14:55:29,140 - agents.document_processing_agent - INFO - Processing document: Pay_Stub_1.pdf (pdf)
+2025-09-27 14:55:29,181 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-27 14:55:29,181 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-27 14:55:30,230 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-09-27 14:55:30,258 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-27 14:55:30,258 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-27 14:55:37,805 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-09-27 14:55:37,809 - agents.document_processing_agent - INFO - Successfully processed document Pay_Stub_1.pdf: other (confidence: 0.00)
+2025-09-27 14:55:37,810 - agents.base_agent - INFO - Agent doc_processing_agent completed task successfully
+2025-09-27 14:55:37,810 - __main__ - INFO - Document processing completed for loan LOAN-001
+2025-09-27 14:55:37,810 - __main__ - INFO - Step 2: Compliance Check for loan LOAN-001
+2025-09-27 14:55:37,810 - __main__ - INFO - Compliance check completed: 25.0% compliant
+2025-09-27 14:55:37,810 - __main__ - INFO - Step 3: Risk Assessment for loan LOAN-001
+2025-09-27 14:55:37,810 - __main__ - INFO - Risk assessment completed: medium risk (score: 0.5)
+2025-09-27 14:55:37,810 - __main__ - INFO - Step 4: Underwriting Decision for loan LOAN-001
+2025-09-27 14:55:37,810 - __main__ - INFO - Underwriting decision completed: denied - Compliance violations
+2025-09-27 14:55:37,811 - __main__ - INFO - Successfully completed loan processing for loan LOAN-001
+2025-09-27 14:55:44,638 - botocore.credentials - INFO - Found credentials in shared credentials file: ~/.aws/credentials
+2025-09-27 14:55:44,755 - agents.base_agent - INFO - Initialized agent: doc_processing_agent (Document Processing Agent)
+2025-09-27 14:55:44,755 - __main__ - INFO - Initialized 1 agents
+2025-09-27 14:55:44,755 - __main__ - INFO - Loan Origination System initialized
+2025-09-27 14:55:44,756 - __main__ - INFO - Starting loan application processing...
+2025-09-27 14:55:44,756 - __main__ - INFO - Starting loan processing for loan ID: LOAN-001
+2025-09-27 14:55:44,756 - __main__ - INFO - Step 1: Document Processing for loan LOAN-001
+2025-09-27 14:55:44,756 - agents.document_processing_agent - INFO - Processing 3 documents for loan LOAN-001
+2025-09-27 14:55:44,756 - agents.document_processing_agent - INFO - Processing document: Loan_Application_1.pdf (pdf)
+2025-09-27 14:55:44,816 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-27 14:55:44,817 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-27 14:55:45,851 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-09-27 14:55:45,905 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-27 14:55:45,905 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-27 14:55:54,369 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-09-27 14:55:54,371 - agents.document_processing_agent - INFO - Successfully processed document Loan_Application_1.pdf: other (confidence: 0.00)
+2025-09-27 14:55:54,371 - agents.document_processing_agent - INFO - Processing document: Bank_Statement_1.pdf (pdf)
+2025-09-27 14:55:54,403 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-27 14:55:54,404 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-27 14:55:55,656 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-09-27 14:55:55,683 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-27 14:55:55,683 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-27 14:56:48,577 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-09-27 14:56:48,580 - agents.document_processing_agent - INFO - Successfully processed document Bank_Statement_1.pdf: other (confidence: 0.00)
+2025-09-27 14:56:48,580 - agents.document_processing_agent - INFO - Processing document: Pay_Stub_1.pdf (pdf)
+2025-09-27 14:56:48,621 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-27 14:56:48,621 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-27 14:56:49,708 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-09-27 14:56:49,733 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-27 14:56:49,733 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-27 14:56:54,431 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-09-27 14:56:54,432 - agents.document_processing_agent - INFO - Successfully processed document Pay_Stub_1.pdf: other (confidence: 0.00)
+2025-09-27 14:56:54,433 - agents.base_agent - INFO - Agent doc_processing_agent completed task successfully
+2025-09-27 14:56:54,433 - __main__ - INFO - Document processing completed for loan LOAN-001
+2025-09-27 14:56:54,433 - __main__ - INFO - Step 2: Compliance Check for loan LOAN-001
+2025-09-27 14:56:54,433 - __main__ - INFO - Compliance check completed: 25.0% compliant
+2025-09-27 14:56:54,433 - __main__ - INFO - Step 3: Risk Assessment for loan LOAN-001
+2025-09-27 14:56:54,434 - __main__ - INFO - Risk assessment completed: medium risk (score: 0.5)
+2025-09-27 14:56:54,434 - __main__ - INFO - Step 4: Underwriting Decision for loan LOAN-001
+2025-09-27 14:56:54,434 - __main__ - INFO - Underwriting decision completed: denied - Compliance violations
+2025-09-27 14:56:54,434 - __main__ - INFO - Successfully completed loan processing for loan LOAN-001
+2025-09-27 15:23:15,837 - botocore.credentials - INFO - Found credentials in shared credentials file: ~/.aws/credentials
+2025-09-27 15:23:16,058 - agents.base_agent - INFO - Initialized agent: doc_processing_agent (Document Processing Agent)
+2025-09-27 15:23:16,058 - __main__ - INFO - Initialized 1 agents
+2025-09-27 15:23:16,058 - __main__ - INFO - Loan Origination System initialized
+2025-09-27 15:23:16,060 - __main__ - INFO - Starting loan application processing...
+2025-09-27 15:23:16,060 - __main__ - INFO - Starting loan processing for loan ID: LOAN-001
+2025-09-27 15:23:16,060 - __main__ - INFO - Step 1: Document Processing for loan LOAN-001
+2025-09-27 15:23:16,060 - agents.document_processing_agent - INFO - Processing 3 documents for loan LOAN-001
+2025-09-27 15:23:16,060 - agents.document_processing_agent - INFO - Processing document: Loan_Application_1.pdf (pdf)
+2025-09-27 15:23:16,224 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-27 15:23:16,224 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-27 15:23:17,276 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-09-27 15:23:17,307 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-27 15:23:17,307 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-27 15:23:25,968 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-09-27 15:23:25,969 - agents.document_processing_agent - INFO - Successfully processed document Loan_Application_1.pdf: other (confidence: 0.00)
+2025-09-27 15:23:25,969 - agents.document_processing_agent - INFO - Processing document: Bank_Statement_1.pdf (pdf)
+2025-09-27 15:23:26,014 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-27 15:23:26,015 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-27 15:23:27,062 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-09-27 15:23:27,092 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-27 15:23:27,092 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-27 15:24:09,879 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-09-27 15:24:09,881 - agents.document_processing_agent - INFO - Successfully processed document Bank_Statement_1.pdf: other (confidence: 0.00)
+2025-09-27 15:24:09,881 - agents.document_processing_agent - INFO - Processing document: Pay_Stub_1.pdf (pdf)
+2025-09-27 15:24:09,915 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-27 15:24:09,915 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-27 15:24:10,998 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-09-27 15:24:11,024 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-27 15:24:11,024 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-27 15:24:15,831 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-09-27 15:24:15,831 - agents.document_processing_agent - INFO - Successfully processed document Pay_Stub_1.pdf: other (confidence: 0.00)
+2025-09-27 15:24:15,831 - agents.base_agent - INFO - Agent doc_processing_agent completed task successfully
+2025-09-27 15:24:15,832 - __main__ - INFO - Document processing completed for loan LOAN-001
+2025-09-27 15:24:15,832 - __main__ - INFO - Step 2: Compliance Check for loan LOAN-001
+2025-09-27 15:24:15,833 - __main__ - INFO - Compliance check completed: 25.0% compliant
+2025-09-27 15:24:15,833 - __main__ - INFO - Step 3: Risk Assessment for loan LOAN-001
+2025-09-27 15:24:15,833 - __main__ - INFO - Risk assessment completed: medium risk (score: 0.5)
+2025-09-27 15:24:15,833 - __main__ - INFO - Step 4: Underwriting Decision for loan LOAN-001
+2025-09-27 15:24:15,833 - __main__ - INFO - Underwriting decision completed: denied - Compliance violations
+2025-09-27 15:24:15,833 - __main__ - INFO - Successfully completed loan processing for loan LOAN-001
+2025-09-29 19:01:30,708 - botocore.credentials - INFO - Found credentials in shared credentials file: ~/.aws/credentials
+2025-09-29 19:01:30,882 - agents.base_agent - INFO - Initialized agent: doc_processing_agent (Document Processing Agent)
+2025-09-29 19:01:30,883 - __main__ - INFO - Initialized 1 agents
+2025-09-29 19:01:30,883 - __main__ - INFO - Loan Origination System initialized
+2025-09-29 19:01:30,884 - __main__ - INFO - Starting loan application processing...
+2025-09-29 19:01:30,884 - __main__ - INFO - Starting loan processing for loan ID: LOAN-001
+2025-09-29 19:01:30,884 - __main__ - INFO - Step 1: Document Processing for loan LOAN-001
+2025-09-29 19:01:30,884 - agents.document_processing_agent - INFO - Processing 3 documents for loan LOAN-001
+2025-09-29 19:01:30,884 - agents.document_processing_agent - INFO - Processing document: Loan_Application_1.pdf (pdf)
+2025-09-29 19:01:31,229 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-29 19:01:31,230 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-29 19:01:32,317 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-09-29 19:01:32,357 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-29 19:01:32,357 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-29 19:01:40,818 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-09-29 19:01:40,819 - agents.document_processing_agent - INFO - Successfully processed document Loan_Application_1.pdf: other (confidence: 0.00)
+2025-09-29 19:01:40,819 - agents.document_processing_agent - INFO - Processing document: Bank_Statement_1.pdf (pdf)
+2025-09-29 19:01:40,868 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-29 19:01:40,868 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-29 19:01:41,926 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-09-29 19:01:41,973 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-29 19:01:41,973 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-29 19:02:25,884 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-09-29 19:02:25,885 - agents.document_processing_agent - INFO - Successfully processed document Bank_Statement_1.pdf: other (confidence: 0.00)
+2025-09-29 19:02:25,886 - agents.document_processing_agent - INFO - Processing document: Pay_Stub_1.pdf (pdf)
+2025-09-29 19:02:25,950 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-29 19:02:25,951 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-29 19:02:27,014 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-09-29 19:02:27,054 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-29 19:02:27,054 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-29 19:02:31,974 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-09-29 19:02:31,974 - agents.document_processing_agent - INFO - Successfully processed document Pay_Stub_1.pdf: other (confidence: 0.00)
+2025-09-29 19:02:31,974 - agents.base_agent - INFO - Agent doc_processing_agent completed task successfully
+2025-09-29 19:02:31,974 - __main__ - INFO - Document processing completed for loan LOAN-001
+2025-09-29 19:02:31,974 - __main__ - INFO - Step 2: Compliance Check for loan LOAN-001
+2025-09-29 19:02:31,975 - __main__ - INFO - Compliance check completed: 25.0% compliant
+2025-09-29 19:02:31,975 - __main__ - INFO - Step 3: Risk Assessment for loan LOAN-001
+2025-09-29 19:02:31,975 - __main__ - INFO - Risk assessment completed: medium risk (score: 0.5)
+2025-09-29 19:02:31,975 - __main__ - INFO - Step 4: Underwriting Decision for loan LOAN-001
+2025-09-29 19:02:31,975 - __main__ - INFO - Underwriting decision completed: denied - Compliance violations
+2025-09-29 19:02:31,975 - __main__ - INFO - Successfully completed loan processing for loan LOAN-001
+2025-09-29 19:03:15,738 - botocore.credentials - INFO - Found credentials in shared credentials file: ~/.aws/credentials
+2025-09-29 19:03:15,947 - agents.base_agent - INFO - Initialized agent: doc_processing_agent (Document Processing Agent)
+2025-09-29 19:03:15,947 - __main__ - INFO - Initialized 1 agents
+2025-09-29 19:03:15,947 - __main__ - INFO - Loan Origination System initialized
+2025-09-29 19:03:15,948 - __main__ - INFO - Starting loan application processing...
+2025-09-29 19:03:15,948 - __main__ - INFO - Starting loan processing for loan ID: LOAN-001
+2025-09-29 19:03:15,948 - __main__ - INFO - Step 1: Document Processing for loan LOAN-001
+2025-09-29 19:03:15,948 - agents.document_processing_agent - INFO - Processing 3 documents for loan LOAN-001
+2025-09-29 19:03:15,948 - agents.document_processing_agent - INFO - Processing document: Loan_Application_1.pdf (pdf)
+2025-09-29 19:03:16,177 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-29 19:03:16,177 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-29 19:03:17,252 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-09-29 19:03:17,289 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-29 19:03:17,289 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-29 19:03:25,587 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-09-29 19:03:25,587 - agents.document_processing_agent - INFO - Successfully processed document Loan_Application_1.pdf: other (confidence: 0.00)
+2025-09-29 19:03:25,587 - agents.document_processing_agent - INFO - Processing document: Bank_Statement_1.pdf (pdf)
+2025-09-29 19:03:25,634 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-29 19:03:25,634 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-29 19:03:26,724 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-09-29 19:03:26,766 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-29 19:03:26,766 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-29 19:04:09,889 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-09-29 19:04:09,891 - agents.document_processing_agent - INFO - Successfully processed document Bank_Statement_1.pdf: other (confidence: 0.00)
+2025-09-29 19:04:09,891 - agents.document_processing_agent - INFO - Processing document: Pay_Stub_1.pdf (pdf)
+2025-09-29 19:04:09,939 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-29 19:04:09,939 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-29 19:04:11,101 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-09-29 19:04:11,144 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-29 19:04:11,144 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-29 19:04:16,107 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-09-29 19:04:16,107 - agents.document_processing_agent - INFO - Successfully processed document Pay_Stub_1.pdf: other (confidence: 0.00)
+2025-09-29 19:04:16,107 - agents.base_agent - INFO - Agent doc_processing_agent completed task successfully
+2025-09-29 19:04:16,107 - __main__ - INFO - Document processing completed for loan LOAN-001
+2025-09-29 19:04:16,107 - __main__ - INFO - Step 2: Compliance Check for loan LOAN-001
+2025-09-29 19:04:16,108 - __main__ - INFO - Compliance check completed: 25.0% compliant
+2025-09-29 19:04:16,108 - __main__ - INFO - Step 3: Risk Assessment for loan LOAN-001
+2025-09-29 19:04:16,108 - __main__ - INFO - Risk assessment completed: medium risk (score: 0.5)
+2025-09-29 19:04:16,108 - __main__ - INFO - Step 4: Underwriting Decision for loan LOAN-001
+2025-09-29 19:04:16,108 - __main__ - INFO - Underwriting decision completed: denied - Compliance violations
+2025-09-29 19:04:16,108 - __main__ - INFO - Successfully completed loan processing for loan LOAN-001
+2025-09-30 01:22:38,138 - botocore.credentials - INFO - Found credentials in shared credentials file: ~/.aws/credentials
+2025-09-30 01:22:38,389 - agents.base_agent - INFO - Initialized agent: doc_processing_agent (Document Processing Agent)
+2025-09-30 01:22:38,389 - __main__ - INFO - Initialized 1 agents
+2025-09-30 01:22:38,389 - __main__ - INFO - Loan Origination System initialized
+2025-09-30 01:22:38,391 - __main__ - INFO - Starting loan application processing...
+2025-09-30 01:22:38,391 - __main__ - INFO - Starting loan processing for loan ID: LOAN-001
+2025-09-30 01:22:38,391 - __main__ - INFO - Step 1: Document Processing for loan LOAN-001
+2025-09-30 01:22:38,392 - agents.document_processing_agent - INFO - Processing 3 documents for loan LOAN-001
+2025-09-30 01:22:38,392 - agents.document_processing_agent - INFO - Processing document: Loan_Application_1.pdf (pdf)
+2025-09-30 01:22:38,607 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-30 01:22:38,607 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-30 01:22:39,694 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-09-30 01:22:39,756 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-30 01:22:39,756 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-30 01:22:48,115 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-09-30 01:22:48,116 - agents.document_processing_agent - INFO - Successfully processed document Loan_Application_1.pdf: other (confidence: 0.00)
+2025-09-30 01:22:48,116 - agents.document_processing_agent - INFO - Processing document: Bank_Statement_1.pdf (pdf)
+2025-09-30 01:22:48,197 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-30 01:22:48,201 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-30 01:22:49,312 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-09-30 01:22:49,355 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-30 01:22:49,355 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-30 01:23:33,186 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-09-30 01:23:33,189 - agents.document_processing_agent - INFO - Successfully processed document Bank_Statement_1.pdf: other (confidence: 0.00)
+2025-09-30 01:23:33,190 - agents.document_processing_agent - INFO - Processing document: Pay_Stub_1.pdf (pdf)
+2025-09-30 01:23:33,294 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-30 01:23:33,295 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-30 01:23:34,332 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-09-30 01:23:34,376 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-09-30 01:23:34,377 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-09-30 01:23:39,017 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-09-30 01:23:39,018 - agents.document_processing_agent - INFO - Successfully processed document Pay_Stub_1.pdf: other (confidence: 0.00)
+2025-09-30 01:23:39,018 - agents.base_agent - INFO - Agent doc_processing_agent completed task successfully
+2025-09-30 01:23:39,018 - __main__ - INFO - Document processing completed for loan LOAN-001
+2025-09-30 01:23:39,019 - __main__ - INFO - Step 2: Compliance Check for loan LOAN-001
+2025-09-30 01:23:39,019 - __main__ - INFO - Compliance check completed: 25.0% compliant
+2025-09-30 01:23:39,019 - __main__ - INFO - Step 3: Risk Assessment for loan LOAN-001
+2025-09-30 01:23:39,019 - __main__ - INFO - Risk assessment completed: medium risk (score: 0.5)
+2025-09-30 01:23:39,019 - __main__ - INFO - Step 4: Underwriting Decision for loan LOAN-001
+2025-09-30 01:23:39,019 - __main__ - INFO - Underwriting decision completed: denied - Compliance violations
+2025-09-30 01:23:39,019 - __main__ - INFO - Successfully completed loan processing for loan LOAN-001
+2025-10-02 13:35:33,902 - botocore.credentials - INFO - Found credentials in shared credentials file: ~/.aws/credentials
+2025-10-02 13:35:34,046 - agents.base_agent - INFO - Initialized agent: doc_processing_agent (Document Processing Agent)
+2025-10-02 13:35:34,046 - __main__ - INFO - Initialized 1 agents
+2025-10-02 13:35:34,046 - __main__ - INFO - Loan Origination System initialized
+2025-10-02 13:35:34,047 - __main__ - INFO - Starting loan application processing...
+2025-10-02 13:35:34,047 - __main__ - INFO - Starting loan processing for loan ID: LOAN-001
+2025-10-02 13:35:34,047 - __main__ - INFO - Step 1: Document Processing for loan LOAN-001
+2025-10-02 13:35:34,047 - agents.document_processing_agent - INFO - Processing 3 documents for loan LOAN-001
+2025-10-02 13:35:34,047 - agents.document_processing_agent - INFO - Processing document: Loan_Application_1.pdf (pdf)
+2025-10-02 13:35:34,478 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-10-02 13:35:34,478 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-10-02 13:35:35,513 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-10-02 13:35:35,584 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-10-02 13:35:35,584 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-10-02 13:35:44,383 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-10-02 13:35:44,383 - agents.document_processing_agent - INFO - Successfully processed document Loan_Application_1.pdf: other (confidence: 0.00)
+2025-10-02 13:35:44,384 - agents.document_processing_agent - INFO - Processing document: Bank_Statement_1.pdf (pdf)
+2025-10-02 13:35:44,428 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-10-02 13:35:44,429 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-10-02 13:35:45,633 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-10-02 13:35:45,819 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-10-02 13:35:45,819 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-10-02 13:36:30,942 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-10-02 13:36:30,945 - agents.document_processing_agent - INFO - Successfully processed document Bank_Statement_1.pdf: other (confidence: 0.00)
+2025-10-02 13:36:30,945 - agents.document_processing_agent - INFO - Processing document: Pay_Stub_1.pdf (pdf)
+2025-10-02 13:36:31,006 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-10-02 13:36:31,006 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-10-02 13:36:32,057 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-10-02 13:36:32,114 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-10-02 13:36:32,114 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-10-02 13:36:41,184 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-10-02 13:36:41,185 - agents.document_processing_agent - INFO - Successfully processed document Pay_Stub_1.pdf: other (confidence: 0.00)
+2025-10-02 13:36:41,185 - agents.base_agent - INFO - Agent doc_processing_agent completed task successfully
+2025-10-02 13:36:41,185 - __main__ - INFO - Document processing completed for loan LOAN-001
+2025-10-02 13:36:41,185 - __main__ - INFO - Step 2: Compliance Check for loan LOAN-001
+2025-10-02 13:36:41,186 - __main__ - INFO - Compliance check completed: 25.0% compliant
+2025-10-02 13:36:41,186 - __main__ - INFO - Step 3: Risk Assessment for loan LOAN-001
+2025-10-02 13:36:41,186 - __main__ - INFO - Risk assessment completed: medium risk (score: 0.5)
+2025-10-02 13:36:41,186 - __main__ - INFO - Step 4: Underwriting Decision for loan LOAN-001
+2025-10-02 13:36:41,186 - __main__ - INFO - Underwriting decision completed: denied - Compliance violations
+2025-10-02 13:36:41,186 - __main__ - INFO - Successfully completed loan processing for loan LOAN-001
+2025-10-02 15:21:43,277 - botocore.credentials - INFO - Found credentials in shared credentials file: ~/.aws/credentials
+2025-10-02 15:21:43,524 - agents.base_agent - INFO - Initialized agent: doc_processing_agent (Document Processing Agent)
+2025-10-02 15:21:43,524 - __main__ - INFO - Initialized 1 agents
+2025-10-02 15:21:43,524 - __main__ - INFO - Loan Origination System initialized
+2025-10-02 15:21:43,526 - __main__ - INFO - Starting loan application processing...
+2025-10-02 15:21:43,526 - __main__ - INFO - Starting loan processing for loan ID: LOAN-001
+2025-10-02 15:21:43,526 - __main__ - INFO - Step 1: Document Processing for loan LOAN-001
+2025-10-02 15:21:43,526 - agents.document_processing_agent - INFO - Processing 3 documents for loan LOAN-001
+2025-10-02 15:21:43,526 - agents.document_processing_agent - INFO - Processing document: Loan_Application_1.pdf (pdf)
+2025-10-02 15:21:43,864 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-10-02 15:21:43,864 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-10-02 15:21:44,936 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-10-02 15:21:44,977 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-10-02 15:21:44,978 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-10-02 15:21:53,589 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-10-02 15:21:53,590 - agents.document_processing_agent - INFO - Successfully processed document Loan_Application_1.pdf: other (confidence: 0.00)
+2025-10-02 15:21:53,590 - agents.document_processing_agent - INFO - Processing document: Bank_Statement_1.pdf (pdf)
+2025-10-02 15:21:53,640 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-10-02 15:21:53,641 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-10-02 15:21:54,874 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-10-02 15:21:54,913 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-10-02 15:21:54,913 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-10-02 15:22:37,350 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-10-02 15:22:37,351 - agents.document_processing_agent - INFO - Successfully processed document Bank_Statement_1.pdf: other (confidence: 0.00)
+2025-10-02 15:22:37,351 - agents.document_processing_agent - INFO - Processing document: Pay_Stub_1.pdf (pdf)
+2025-10-02 15:22:37,395 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-10-02 15:22:37,395 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-10-02 15:22:38,711 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-10-02 15:22:38,749 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-10-02 15:22:38,750 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-10-02 15:22:42,214 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-10-02 15:22:42,215 - agents.document_processing_agent - INFO - Successfully processed document Pay_Stub_1.pdf: other (confidence: 0.00)
+2025-10-02 15:22:42,215 - agents.base_agent - INFO - Agent doc_processing_agent completed task successfully
+2025-10-02 15:22:42,215 - __main__ - INFO - Document processing completed for loan LOAN-001
+2025-10-02 15:22:42,215 - __main__ - INFO - Step 2: Compliance Check for loan LOAN-001
+2025-10-02 15:22:42,216 - __main__ - INFO - Compliance check completed: 25.0% compliant
+2025-10-02 15:22:42,216 - __main__ - INFO - Step 3: Risk Assessment for loan LOAN-001
+2025-10-02 15:22:42,216 - __main__ - INFO - Risk assessment completed: medium risk (score: 0.5)
+2025-10-02 15:22:42,216 - __main__ - INFO - Step 4: Underwriting Decision for loan LOAN-001
+2025-10-02 15:22:42,216 - __main__ - INFO - Underwriting decision completed: denied - Compliance violations
+2025-10-02 15:22:42,216 - __main__ - INFO - Successfully completed loan processing for loan LOAN-001
+2025-10-02 15:56:38,800 - botocore.credentials - INFO - Found credentials in shared credentials file: ~/.aws/credentials
+2025-10-02 15:56:39,280 - agents.base_agent - INFO - Initialized agent: doc_processing_agent (Document Processing Agent)
+2025-10-02 15:56:39,280 - __main__ - INFO - Initialized 1 agents
+2025-10-02 15:56:39,280 - __main__ - INFO - Loan Origination System initialized
+2025-10-02 15:56:39,283 - __main__ - INFO - Starting loan application processing...
+2025-10-02 15:56:39,283 - __main__ - INFO - Starting loan processing for loan ID: LOAN-001
+2025-10-02 15:56:39,283 - __main__ - INFO - Step 1: Document Processing for loan LOAN-001
+2025-10-02 15:56:39,283 - agents.document_processing_agent - INFO - Processing 3 documents for loan LOAN-001
+2025-10-02 15:56:39,283 - agents.document_processing_agent - INFO - Processing document: Loan_Application_1.pdf (pdf)
+2025-10-02 15:56:39,922 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-10-02 15:56:39,922 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-10-02 15:56:40,989 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-10-02 15:56:41,034 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-10-02 15:56:41,034 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-10-02 15:56:49,356 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-10-02 15:56:49,356 - agents.document_processing_agent - INFO - Successfully processed document Loan_Application_1.pdf: other (confidence: 0.00)
+2025-10-02 15:56:49,357 - agents.document_processing_agent - INFO - Processing document: Bank_Statement_1.pdf (pdf)
+2025-10-02 15:56:49,399 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-10-02 15:56:49,399 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-10-02 15:56:50,419 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-10-02 15:56:50,460 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-10-02 15:56:50,460 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-10-02 15:57:33,657 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-10-02 15:57:33,658 - agents.document_processing_agent - INFO - Successfully processed document Bank_Statement_1.pdf: other (confidence: 0.00)
+2025-10-02 15:57:33,658 - agents.document_processing_agent - INFO - Processing document: Pay_Stub_1.pdf (pdf)
+2025-10-02 15:57:33,719 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-10-02 15:57:33,719 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-10-02 15:57:35,224 - agents.document_processing_agent - ERROR - Document classification failed: Expecting value: line 2 column 1 (char 1)
+2025-10-02 15:57:35,768 - core.bedrock_client - ERROR - Error invoking model anthropic.claude-3-5-sonnet-20241022-v2:0: An error occurred (ValidationException) when calling the InvokeModel operation: Invocation of model ID anthropic.claude-3-5-sonnet-20241022-v2:0 with on-demand throughput isn’t supported. Retry your request with the ID or ARN of an inference profile that contains this model.
+2025-10-02 15:57:35,769 - core.bedrock_client - INFO - Trying fallback model: amazon.titan-text-express-v1
+2025-10-02 15:57:43,463 - agents.document_processing_agent - ERROR - Data extraction failed: Expecting value: line 2 column 1 (char 1)
+2025-10-02 15:57:43,465 - agents.document_processing_agent - INFO - Successfully processed document Pay_Stub_1.pdf: other (confidence: 0.00)
+2025-10-02 15:57:43,466 - agents.base_agent - INFO - Agent doc_processing_agent completed task successfully
+2025-10-02 15:57:43,466 - __main__ - INFO - Document processing completed for loan LOAN-001
+2025-10-02 15:57:43,467 - __main__ - INFO - Step 2: Compliance Check for loan LOAN-001
+2025-10-02 15:57:43,467 - __main__ - INFO - Compliance check completed: 25.0% compliant
+2025-10-02 15:57:43,467 - __main__ - INFO - Step 3: Risk Assessment for loan LOAN-001
+2025-10-02 15:57:43,467 - __main__ - INFO - Risk assessment completed: medium risk (score: 0.5)
+2025-10-02 15:57:43,467 - __main__ - INFO - Step 4: Underwriting Decision for loan LOAN-001
+2025-10-02 15:57:43,467 - __main__ - INFO - Underwriting decision completed: denied - Compliance violations
+2025-10-02 15:57:43,467 - __main__ - INFO - Successfully completed loan processing for loan LOAN-001
